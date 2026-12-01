@@ -101,7 +101,3 @@ All 11 local tests passed. They cover the rescue filters, invalid input, selecte
 - [CS 360 original project documentation](CS%20360%20Original%20Project.docx)
 - [CS 340 original project documentation](CS%20340%20Original%20Project.docx)
 - [CS 360 additional enhancement archive](CS360%20Project%20Enhancement.zip)
-
-## Acknowledgment
-
-ChatGPT (OpenAI) assisted with drafting and revising the professional self-assessment and organizing this portfolio.
